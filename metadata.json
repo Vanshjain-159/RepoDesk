@@ -1,0 +1,6 @@
+{
+  "name": "Fret & Repo",
+  "description": "Manage your guitar builds, GitHub projects, repositories, tasks, and comments from one workspace—sync with a repo or handle it yourself.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
